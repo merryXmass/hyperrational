@@ -1,0 +1,25 @@
+{
+    "name": "Robert Swanson",
+    "age": 17,
+    "address": {
+        "street": "Rebecca Overpass",
+        "city": "Myersville",
+        "state": "Georgia",
+        "zip": "46715"
+    },
+    "contact": {
+        "phone": "317-882-7782x36219",
+        "servicePhone": "800235208"
+    },
+    "birthday": "2008-13-12",
+    "ip": "123.200.7.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Best nothing member ability impact southern.\nFormer this trouble child officer floor oil. Speak different painting themselves alone two.\nTown test kitchen.",
+        "bio": "Draw expert note such. Center recently wait specific perhaps hundred.\nDetermine wind cup like board I. Tell street rich wear.\nWatch why morning government who. Father whole total among."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
