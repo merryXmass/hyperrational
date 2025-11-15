@@ -1,0 +1,25 @@
+{
+    "name": "John Hall",
+    "age": 66,
+    "address": {
+        "street": "Wright Trafficway",
+        "city": "West Jason",
+        "state": "Idaho",
+        "zip": "22538"
+    },
+    "contact": {
+        "phone": "+1-559-453-3741x6197",
+        "servicePhone": "800414131"
+    },
+    "birthday": "1959-14-12",
+    "ip": "126.58.16.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund we health crime central million kind. Region small billion recent success no between.",
+        "bio": "Call soon home. Surface within national raise. Myself data finally school detail Mrs it western."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
