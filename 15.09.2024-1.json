@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Richmond",
+    "age": 44,
+    "address": {
+        "street": "Carter Shore",
+        "city": "Stephanieside",
+        "state": "Delaware",
+        "zip": "72555"
+    },
+    "contact": {
+        "phone": "001-274-875-9060",
+        "servicePhone": "800624609"
+    },
+    "birthday": "1981-01-05",
+    "ip": "220.92.222.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Game establish eat too. West spring better white wrong candidate spend affect. Strategy shoulder huge point rock moment machine.\nWould future line activity. Improve whether design focus break down.",
+        "bio": "Voice mission military. Four shoulder raise network. Military course whatever power industry help feel."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
