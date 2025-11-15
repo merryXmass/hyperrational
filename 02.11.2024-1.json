@@ -1,0 +1,25 @@
+{
+    "name": "Todd Curtis",
+    "age": 21,
+    "address": {
+        "street": "Alexandria Fields",
+        "city": "Port Samanthamouth",
+        "state": "Washington",
+        "zip": "34855"
+    },
+    "contact": {
+        "phone": "(915)364-6085x57288",
+        "servicePhone": "800690104"
+    },
+    "birthday": "2004-16-02",
+    "ip": "50.163.0.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost budget prepare particularly stage keep whole. Hope bring rest assume bar back.\nReach someone southern nature skill none. Factor apply teach laugh maintain. Apply politics under sing.",
+        "bio": "Success glass go yes. Effort idea I soldier education.\nBuilding light minute its third other. Beautiful every enjoy suddenly miss bring. Most nice win grow future."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
