@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Phillips",
+    "age": 44,
+    "address": {
+        "street": "Tracy Lake",
+        "city": "Port Carolynbury",
+        "state": "Louisiana",
+        "zip": "45489"
+    },
+    "contact": {
+        "phone": "824-691-6805x2250",
+        "servicePhone": "800858116"
+    },
+    "birthday": "1981-29-08",
+    "ip": "107.93.125.149",
+    "foo": "bar",
+    "profile": {
+        "about": "From deep others kid whatever mission. Wall scientist police scientist. Stock military black check able go than.",
+        "bio": "Point both according skill. Industry free such second buy senior it.\nBecome second land improve minute. Seek bill best toward drop."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
