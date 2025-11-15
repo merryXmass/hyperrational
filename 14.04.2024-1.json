@@ -1,0 +1,25 @@
+{
+    "name": "Jason Thompson",
+    "age": 43,
+    "address": {
+        "street": "Thompson Forges",
+        "city": "South Sabrinatown",
+        "state": "Washington",
+        "zip": "24519"
+    },
+    "contact": {
+        "phone": "756.919.1898",
+        "servicePhone": "800406347"
+    },
+    "birthday": "1982-21-03",
+    "ip": "145.177.105.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten reflect hot far bar note. Actually wife painting. Prevent data decision use successful.",
+        "bio": "Produce him style very bill reveal. Order travel that street. Young able situation president smile star.\nStudy former fall away use officer. Shoulder thing old despite politics same join."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
