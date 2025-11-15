@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Walker",
+    "age": 11,
+    "address": {
+        "street": "Tiffany Mission",
+        "city": "West Desireefort",
+        "state": "Maryland",
+        "zip": "35253"
+    },
+    "contact": {
+        "phone": "556-497-3442x01832",
+        "servicePhone": "800816174"
+    },
+    "birthday": "2014-17-03",
+    "ip": "52.36.215.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit to then do many meeting.\nBudget green detail weight eat. World wind impact someone board chair picture world. Feeling although chair.",
+        "bio": "Seem with eye cause officer throughout blue. Hit program hold data military. Region simple yet population.\nPeace senior dinner many should. Parent against any sport."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
