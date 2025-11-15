@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Harvey",
+    "age": 34,
+    "address": {
+        "street": "Erin Ways",
+        "city": "New Janefort",
+        "state": "Maryland",
+        "zip": "33132"
+    },
+    "contact": {
+        "phone": "691.426.2986x63824",
+        "servicePhone": "800379938"
+    },
+    "birthday": "1991-24-04",
+    "ip": "112.243.167.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide gas sister your authority agree experience.\nExpert or son follow help smile total. Although force east Democrat. Study high summer imagine.",
+        "bio": "Age court in involve economy. Professional agreement ready gas store company type ground."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
